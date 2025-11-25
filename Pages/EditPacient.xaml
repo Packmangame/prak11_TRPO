@@ -1,0 +1,197 @@
+﻿<Page x:Class="prak7_romanov.Pages.EditPacient"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:valid="clr-namespace:prak7_romanov.ValidationRules"
+      xmlns:local="clr-namespace:prak7_romanov.Pages"
+      xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+      
+      mc:Ignorable="d" 
+      Height="450" Width="800"
+      Title="EditPacient">
+
+
+    <Grid Style="{StaticResource FormGridStyle}">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="2*"/>
+            <RowDefinition Height="55"/>
+        </Grid.RowDefinitions>
+
+        <Label Grid.Row="0" Content="Редактирование информации о пациенте" Style="{DynamicResource TopLabel}" />
+
+
+        <ScrollViewer Style="{StaticResource FormScrollViewer}" Grid.Row="1">
+            <StackPanel Style="{StaticResource FormStackPanel}">
+
+
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <Label Grid.Row="0" Grid.Column="0" Content="ID:" VerticalAlignment="Center" Style="{DynamicResource BasedLabel}"/>
+                    <TextBlock Grid.Row="0" Grid.Column="1" Text="{Binding SelectedPacient.Id}" VerticalAlignment="Center" FontWeight="Bold"/>
+
+                    <Label Grid.Row="1" Grid.Column="0" Content="Фамилия:" Style="{DynamicResource BasedLabel}" VerticalAlignment="Center"/>
+                    <StackPanel Grid.Row="1" Grid.Column="1" Orientation="Vertical">
+                        <TextBox x:Name="_pacientLastName" Style="{DynamicResource NeonTextBoxStyle}">
+                            <TextBox.Text>
+                                <Binding Path="SelectedPacient.LastName" UpdateSourceTrigger="PropertyChanged">
+                                    <Binding.ValidationRules>
+                                        <valid:EmptySpace ValidatesOnTargetUpdated="True"/>
+                                        <valid:TextRule ValidatesOnTargetUpdated="True"/>
+                                    </Binding.ValidationRules>
+                                </Binding>
+                            </TextBox.Text>
+                        </TextBox>
+                        <ItemsControl ItemsSource="{Binding ElementName=_pacientLastName,Path=(Validation.Errors)}" Style="{DynamicResource ErrorValidationStyle}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap" />
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+
+                    <Label Grid.Row="2" Grid.Column="0" Content="Имя:" Style="{DynamicResource BasedLabel}" VerticalAlignment="Center"/>
+                    <StackPanel Grid.Row="2" Grid.Column="1" Orientation="Vertical">
+                        <TextBox x:Name="_pacientName" Style="{DynamicResource NeonTextBoxStyle}">
+                            <TextBox.Text>
+                                <Binding Path="SelectedPacient.Name" UpdateSourceTrigger="PropertyChanged">
+                                    <Binding.ValidationRules>
+                                        <valid:EmptySpace ValidatesOnTargetUpdated="True"/>
+                                        <valid:TextRule ValidatesOnTargetUpdated="True"/>
+                                    </Binding.ValidationRules>
+                                </Binding>
+                            </TextBox.Text>
+                        </TextBox>
+                        <ItemsControl Style="{DynamicResource ErrorValidationStyle}" ItemsSource="{Binding ElementName=_pacientName,Path=(Validation.Errors)}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+
+                    <Label Style="{DynamicResource BasedLabel}" Grid.Row="3" Grid.Column="0" Content="Отчество:" VerticalAlignment="Center"/>
+                    <StackPanel Grid.Row="3" Grid.Column="1" Orientation="Vertical">
+                        <TextBox x:Name="_pacientMiddleName" Style="{DynamicResource NeonTextBoxStyle}">
+                            <TextBox.Text>
+                                <Binding Path="SelectedPacient.MiddleName" UpdateSourceTrigger="PropertyChanged">
+                                    <Binding.ValidationRules>
+                                        <valid:EmptySpace ValidatesOnTargetUpdated="True"/>
+                                        <valid:TextRule ValidatesOnTargetUpdated="True"/>
+                                    </Binding.ValidationRules>
+                                </Binding>
+                            </TextBox.Text>
+                        </TextBox>
+                        <ItemsControl Style="{DynamicResource ErrorValidationStyle}" ItemsSource="{Binding ElementName=_pacientMiddleName,Path=(Validation.Errors)}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap" />
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+
+                    <Label Grid.Row="4" Grid.Column="0" Content="Дата рождения:" Style="{DynamicResource BasedLabel}" VerticalAlignment="Center"/>
+                    <StackPanel Grid.Row="4" Grid.Column="1" Orientation="Vertical">
+                        <DatePicker x:Name="_pacientBirthday" Style="{DynamicResource NeonDatePickerStyle}" materialDesign:HintAssist.Hint="Дата рождения">
+                            <DatePicker.SelectedDate>
+                                <Binding Path="SelectedPacient.Birthday" UpdateSourceTrigger="PropertyChanged">
+                                    <Binding.ValidationRules>
+                                        <valid:EmptySpace ValidatesOnTargetUpdated="True"/>
+                                        <valid:DateRule ValidatesOnTargetUpdated="True"/>
+                                    </Binding.ValidationRules>
+                                </Binding>
+                            </DatePicker.SelectedDate>
+                        </DatePicker>
+                        <ItemsControl Style="{DynamicResource ErrorValidationStyle}" ItemsSource="{Binding ElementName=_pacientBirthday,Path=(Validation.Errors)}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap" />
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+
+                    <Label Grid.Row="5" Grid.Column="0" Content="Телефон:" Style="{DynamicResource BasedLabel}" VerticalAlignment="Center"/>
+                    <StackPanel Grid.Row="5" Grid.Column="1" Orientation="Vertical">
+                        <TextBox x:Name="_pacientPhone" Style="{DynamicResource NeonTextBoxStyle}">
+                            <TextBox.Text>
+                                <Binding Path="SelectedPacient.PhoneNumber" UpdateSourceTrigger="PropertyChanged">
+                                    <Binding.ValidationRules>
+                                        <valid:EmptySpace ValidatesOnTargetUpdated="True"/>
+                                        <valid:PhoneRule ValidatesOnTargetUpdated="True"/>
+                                    </Binding.ValidationRules>
+                                </Binding>
+                            </TextBox.Text>
+                        </TextBox>
+                        <ItemsControl ItemsSource="{Binding ElementName=_pacientPhone,Path=(Validation.Errors)}" Style="{DynamicResource ErrorValidationStyle}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap" />
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+                </Grid>
+
+
+
+
+                <StackPanel>
+                    <Label Content="История приемов" FontWeight="Bold" Style="{DynamicResource BasedLabel}"/>
+
+                    <Button Content="Добавить прием" 
+                                    Click="AddAppointment_Click" 
+                                    Style="{DynamicResource AddButtonStyle}"
+                                    HorizontalAlignment="Left"
+                                    Margin="0,10,0,10"/>
+
+                    <ListView ItemsSource="{Binding SelectedPacient.PacientStories}" 
+                                      Style="{DynamicResource NeonListViewStyle}"
+                                      Height="200">
+                        <ListView.ItemTemplate>
+                            <DataTemplate>
+
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="100"/>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="Auto"/>
+                                    </Grid.ColumnDefinitions>
+
+                                    <TextBlock Grid.Column="0" Text="{Binding Date}" VerticalAlignment="Center"/>
+                                    <TextBlock Grid.Column="1" Text="{Binding Diagnosis}" VerticalAlignment="Center" TextWrapping="Wrap" Margin="5,0"/>
+                                    <Button Grid.Column="2" Content="✏️"  Click="EditAppointment_Click" Style="{DynamicResource StandardButtonStyle}"/>
+                                </Grid>
+
+                            </DataTemplate>
+                        </ListView.ItemTemplate>
+                    </ListView>
+                </StackPanel>
+
+            </StackPanel>
+        </ScrollViewer>
+
+
+        <StackPanel Grid.Row="2" Style="{StaticResource ButtonPanel}" >
+            <Button Content="Сохранить" Click="SavePatient_Click" Style="{DynamicResource AddButtonStyle}"/>
+            <Button Content="Отмена" Click="Cancel_Click" Style="{DynamicResource StandardButtonStyle}"/>
+            <Button Click="DeletePatient_Click" Style="{DynamicResource DeleteButtonStyle}"/>
+        </StackPanel>
+    </Grid>
+</Page>

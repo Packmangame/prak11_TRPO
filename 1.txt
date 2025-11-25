@@ -1,0 +1,751 @@
+---------------------------------------------CreatePacient---------------------------------------------------
+
+    <!--<Grid >
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Label Grid.Row="0" Content="Создание нового пациента" 
+                    Style="{DynamicResource TopLabel}"/>
+
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition/>
+                    </Grid.ColumnDefinitions>
+                    
+                    
+                    <TextBlock Grid.Row="0" Grid.Column="0" Text="Фамилия:"/>
+                    <StackPanel Orientation="Vertical" Grid.Row="0" Grid.Column="1">
+                        <TextBox x:Name="_pacientLastName" >
+                            <TextBox.Text>
+                                <Binding Path="CurrentPacient.LastName" UpdateSourceTrigger="PropertyChanged">
+                                    <Binding.ValidationRules>
+                                        <valid:EmptySpace ValidatesOnTargetUpdated="True"/>
+                                        <valid:TextRule ValidatesOnTargetUpdated="True"/>
+                                    </Binding.ValidationRules>
+                                </Binding>
+                            </TextBox.Text>
+                        </TextBox>
+
+                        <ItemsControl ItemsSource="{Binding ElementName=_pacientLastName,Path=(Validation.Errors)}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+
+                    <TextBlock Grid.Row="1" Grid.Column="0" Text="Имя:" />
+                    <StackPanel Orientation="Vertical" Grid.Row="1" Grid.Column="1">
+                        <TextBox x:Name="_pacientName" >
+                            <TextBox.Text>
+                                <Binding Path="CurrentPacient.Name" UpdateSourceTrigger="PropertyChanged">
+                                    <Binding.ValidationRules>
+                                        <valid:EmptySpace ValidatesOnTargetUpdated="True"/>
+                                        <valid:TextRule ValidatesOnTargetUpdated="True"/>
+                                    </Binding.ValidationRules>
+                                </Binding>
+                            </TextBox.Text>
+                        </TextBox>
+
+                        <ItemsControl ItemsSource="{Binding ElementName=_pacientName,Path=(Validation.Errors)}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+
+                    <TextBlock Grid.Row="2" Grid.Column="0" Text="Отчество:" />
+                    <StackPanel Orientation="Vertical" Grid.Row="2" Grid.Column="1">
+                        <TextBox x:Name="_pacientMiddleName" >
+                            <TextBox.Text>
+                                <Binding Path="CurrentPacient.MiddleName" UpdateSourceTrigger="PropertyChanged">
+                                    <Binding.ValidationRules>
+                                        <valid:EmptySpace ValidatesOnTargetUpdated="True"/>
+                                        <valid:TextRule ValidatesOnTargetUpdated="True"/>
+                                    </Binding.ValidationRules>
+                                </Binding>
+                            </TextBox.Text>
+                        </TextBox>
+
+                        <ItemsControl ItemsSource="{Binding ElementName=_pacientMiddleName,Path=(Validation.Errors)}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+                   
+
+                    <TextBlock Grid.Row="3" Grid.Column="0" Text="Дата рождения:"/>
+                    <StackPanel Orientation="Vertical" Grid.Row="3" Grid.Column="1">
+                        <DatePicker x:Name="_pacientBirthday">
+                            <DatePicker.SelectedDate>
+                                <Binding Path="CurrentPacient.Birthday" UpdateSourceTrigger="PropertyChanged">
+                                    <Binding.ValidationRules>
+                                        <valid:EmptySpace ValidatesOnTargetUpdated="True"/>
+                                        <valid:DateRule ValidatesOnTargetUpdated="True"/>
+                                    </Binding.ValidationRules>
+                                </Binding>
+                            </DatePicker.SelectedDate>
+                        </DatePicker>
+
+                        <ItemsControl ItemsSource="{Binding ElementName=_pacientBirthday,Path=(Validation.Errors)}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+
+                    <TextBlock Grid.Row="4" Grid.Column="0" Text="Телефон:" Margin="5" VerticalAlignment="Center"/>
+                    <StackPanel Orientation="Vertical" Grid.Row="4" Grid.Column="1">
+                        <TextBox x:Name="_pacientPhone">
+                            <TextBox.Text>
+                                <Binding Path="CurrentPacient.PhoneNumber" UpdateSourceTrigger="PropertyChanged">
+                                    <Binding.ValidationRules>
+                                        <valid:EmptySpace ValidatesOnTargetUpdated="True"/>
+                                        <valid:PhoneRule ValidatesOnTargetUpdated="True"/>
+                                    </Binding.ValidationRules>
+                                </Binding>
+                            </TextBox.Text>
+                        </TextBox>
+
+                        <ItemsControl ItemsSource="{Binding ElementName=_pacientPhone,Path=(Validation.Errors)}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+                </Grid>
+                
+            </StackPanel>
+        </ScrollViewer>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal">
+            <Button Content="Сохранить" Click="SavePatient_Click" Style="{DynamicResource StandardButtonStyle}" />
+            <Button Content="Отмена" Click="Cancel_Click" Style="{DynamicResource StandardButtonStyle}"/>
+        </StackPanel>
+    </Grid>-->
+
+
+
+
+------------------------------------------------------LoginScreen-----------------------------------------------
+
+    <!--<Page.DataContext>
+        <model:MainViewModel/>
+    </Page.DataContext>
+    <Grid HorizontalAlignment="Center" VerticalAlignment="Center">
+        <WrapPanel Orientation="Vertical">
+            <Label  Content="Вход" HorizontalAlignment="Center" Style="{DynamicResource TopLabel}"/>
+            
+            
+            <StackPanel>
+                <Label Content="ID"/>
+                <TextBox x:Name="login" Style="{DynamicResource NeonTextBoxStyle}">
+                    <TextBox.Text>
+                        <Binding Path="LoginId" Mode="TwoWay" UpdateSourceTrigger="PropertyChanged">
+                            <Binding.ValidationRules>
+                                <valid:EmptySpace  ValidatesOnTargetUpdated="True"/>
+                            </Binding.ValidationRules>
+                        </Binding>
+                    </TextBox.Text>
+                </TextBox>
+
+                <ItemsControl ItemsSource="{Binding ElementName=login, Path=(Validation.Errors)}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+               
+            </StackPanel>
+          
+            <StackPanel>
+                <Label Content="Пароль"/>
+                <TextBox x:Name="password" Style="{DynamicResource NeonTextBoxStyle}">
+                    <TextBox.Text>
+                        <Binding Path="LoginPassword"  UpdateSourceTrigger="PropertyChanged">
+                            <Binding.ValidationRules>
+                                <valid:EmptySpace ValidatesOnTargetUpdated="True"/>
+                                <valid:PasswordRule ValidatesOnTargetUpdated="True"/>
+                            </Binding.ValidationRules>
+                        </Binding>
+                    </TextBox.Text>
+                </TextBox>
+
+                <ItemsControl ItemsSource="{Binding ElementName=password, Path=(Validation.Errors)}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </StackPanel>
+            
+            <Button Content="Войти" Click="Login_Click" Style="{DynamicResource StandardButtonStyle}"/>
+            
+            <TextBlock HorizontalAlignment="Center" FontSize="8">
+            <Hyperlink Click="GoToRegister_Click" TextDecorations="None" >
+                Нет аккаунта? <Run Text="Зарегистрируйтесь" FontWeight="Bold" Foreground="Blue"/>
+            </Hyperlink>
+            </TextBlock>
+        </WrapPanel>
+           
+    </Grid>-->
+
+-------------------------------------------------------RegisterScreen---------------------------------------
+    <!--<Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="150"/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition />
+            <RowDefinition Height="50"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Column="1">
+            <StackPanel>
+                <TextBox x:Name="Name">
+                    <TextBox.Text>
+                        <Binding Path="CurrentDoctor.Name" Mode="TwoWay" UpdateSourceTrigger="PropertyChanged">
+                            <Binding.ValidationRules>
+                                <valid:EmptySpace  ValidatesOnTargetUpdated="True"/>
+                                <valid:TextRule ValidatesOnTargetUpdated="True"/>
+                            </Binding.ValidationRules>
+                        </Binding>
+                    </TextBox.Text>
+                </TextBox>
+                <ItemsControl ItemsSource="{Binding ElementName=Name,Path=(Validation.Errors)}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </StackPanel>
+
+            <StackPanel>
+               <TextBox x:Name="lastName">
+                    <TextBox.Text>
+                        <Binding Path="CurrentDoctor.LastName" Mode="TwoWay" UpdateSourceTrigger="PropertyChanged">
+                            <Binding.ValidationRules>
+                                <valid:EmptySpace ValidatesOnTargetUpdated="True"/>
+                                <valid:TextRule ValidatesOnTargetUpdated="True"/>
+                            </Binding.ValidationRules>
+                        </Binding>
+                    </TextBox.Text>
+                </TextBox>
+                <ItemsControl ItemsSource="{Binding ElementName=lastName,Path=(Validation.Errors)}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </StackPanel>
+
+            <StackPanel>
+                <TextBox x:Name="midName">
+                    <TextBox.Text>
+                        <Binding Path="CurrentDoctor.MiddleName" Mode="TwoWay" UpdateSourceTrigger="PropertyChanged">
+                            <Binding.ValidationRules>
+                                <valid:EmptySpace ValidatesOnTargetUpdated="True"/>
+                                <valid:TextRule ValidatesOnTargetUpdated="True"/>
+                            </Binding.ValidationRules>
+                        </Binding>
+                    </TextBox.Text>
+                </TextBox>
+                <ItemsControl ItemsSource="{Binding ElementName=midName,Path=(Validation.Errors)}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </StackPanel>
+
+            <StackPanel>
+                <TextBox x:Name="Spec">
+                    <TextBox.Text>
+                        <Binding Path="CurrentDoctor.Specialisation" Mode="TwoWay" UpdateSourceTrigger="PropertyChanged">
+                            <Binding.ValidationRules>
+                                <valid:EmptySpace ValidatesOnTargetUpdated="True"/>
+                                <valid:TextRule ValidatesOnTargetUpdated="True"/>
+                            </Binding.ValidationRules>
+                        </Binding>
+                    </TextBox.Text>
+                </TextBox>
+                <ItemsControl ItemsSource="{Binding ElementName=Spec,Path=(Validation.Errors)}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </StackPanel>
+
+            <StackPanel>
+                <TextBox x:Name="Password1">
+                    <TextBox.Text>
+                        <Binding Path="CurrentDoctor.Password" UpdateSourceTrigger="PropertyChanged">
+                            <Binding.ValidationRules>
+                                <valid:EmptySpace ValidatesOnTargetUpdated="True"/>
+                                <valid:PasswordRule ValidatesOnTargetUpdated="True"/>
+                            </Binding.ValidationRules>
+                        </Binding>
+                    </TextBox.Text>
+                </TextBox>
+                <ItemsControl ItemsSource="{Binding ElementName=Password1,Path=(Validation.Errors)}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </StackPanel>
+
+            <StackPanel>
+                <TextBox x:Name="Password2">
+                    <TextBox.Text>
+                        <Binding Path="CurrentDoctor.Password" UpdateSourceTrigger="PropertyChanged">
+                            <Binding.ValidationRules>
+                                <valid:EmptySpace ValidatesOnTargetUpdated="True"/>
+                                <valid:PasswordRule ValidatesOnTargetUpdated="True"/>
+                            </Binding.ValidationRules>
+                        </Binding>
+                    </TextBox.Text>
+                </TextBox>
+                <ItemsControl ItemsSource="{Binding ElementName=Password2,Path=(Validation.Errors)}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding ErrorContent }" TextWrapping="Wrap"/>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </StackPanel>
+            <Button Content="Загеристрироваться" Click="Register_Click"/>
+        </StackPanel>
+
+        <StackPanel>
+            <Label Content="Имя" />
+            <Label Content="Фамилия" />
+            <Label Content="Отчество" />
+            <Label Content="Специализация" />
+            <Label Content="Пароль" />
+            <Label Content="Подтвердите пароль" />
+        </StackPanel>
+        
+        <StackPanel Grid.Row="1" VerticalAlignment="Center">
+            <Button Content="Назад" Click="Button_Click"/>
+        </StackPanel>
+    </Grid>-->
+
+-------------------------------------------------------PriemScreen-----------------------------------------
+
+    <!--<Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Label Grid.Row="0" Content="Прием пациента" 
+                  Style="{DynamicResource TopLabel}"/>
+
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+               
+                <StackPanel Orientation="Vertical">
+                    <TextBlock Text="{Binding SelectedPacient.LastName}" FontWeight="Bold" FontSize="14"/>
+                    <TextBlock Text="{Binding SelectedPacient.Name}"/>
+                    <TextBlock Text="{Binding SelectedPacient.MiddleName}"/>
+                    <TextBlock Text="{Binding SelectedPacient.PhoneNumber}"/>
+                </StackPanel>
+                
+
+               
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition/>
+                    </Grid.ColumnDefinitions>
+
+                    <TextBlock Grid.Row="0" Grid.Column="0" Text="Дата приема:" VerticalAlignment="Center"/>
+                    <StackPanel Orientation="Vertical" Grid.Row="0" Grid.Column="1">
+                        <DatePicker x:Name="_pacientDate">
+                            <DatePicker.SelectedDate>
+                                <Binding Path="CurrentPacientStory.Date" UpdateSourceTrigger="PropertyChanged">
+                                    <Binding.ValidationRules>
+                                        <valid:EmptySpace ValidatesOnTargetUpdated="True"/>
+                                        <valid:DateRule ValidatesOnTargetUpdated="True"/>
+                                    </Binding.ValidationRules>
+                                </Binding>
+                            </DatePicker.SelectedDate>
+                        </DatePicker>
+
+                        <ItemsControl ItemsSource="{Binding ElementName=_pacientDate,Path=(Validation.Errors)}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+
+                    <TextBlock Grid.Row="1" Grid.Column="0" Text="Диагноз:" Margin="5" VerticalAlignment="Center"/>
+                    <StackPanel Orientation="Vertical" Grid.Row="1" Grid.Column="1">
+                        <TextBox x:Name="_pacientDiagnos" >
+                            <TextBox.Text>
+                                <Binding Path="CurrentPacientStory.Diagnosis" UpdateSourceTrigger="PropertyChanged">
+                                    <Binding.ValidationRules>
+                                        <valid:EmptySpace ValidatesOnTargetUpdated="True"/>
+                                        <valid:TextRule ValidatesOnTargetUpdated="True"/>
+                                    </Binding.ValidationRules>
+                                </Binding>
+                            </TextBox.Text>
+                        </TextBox>
+
+                        <ItemsControl ItemsSource="{Binding ElementName=_pacientDiagnos,Path=(Validation.Errors)}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+
+                    <TextBlock Grid.Row="2" Grid.Column="0" Text="Рекомендации:" Margin="5" VerticalAlignment="Top"/>
+                    <StackPanel Orientation="Vertical" Grid.Row="2" Grid.Column="1">
+                        <TextBox x:Name="_pacientRec" >
+                            <TextBox.Text>
+                                <Binding Path="CurrentPacientStory.Recommendations" UpdateSourceTrigger="PropertyChanged">
+                                    <Binding.ValidationRules>
+                                        <valid:EmptySpace ValidatesOnTargetUpdated="True"/>
+                                        <valid:TextRule ValidatesOnTargetUpdated="True"/>
+                                    </Binding.ValidationRules>
+                                </Binding>
+                            </TextBox.Text>
+                        </TextBox>
+
+                        <ItemsControl ItemsSource="{Binding ElementName=_pacientRec,Path=(Validation.Errors)}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+                </Grid>
+                
+               
+                <ListView ItemsSource="{Binding SelectedPacient.PacientStories}">
+                    <ListView.ItemTemplate>
+                        <DataTemplate>
+                            <Border BorderBrush="LightGray" >
+                                <StackPanel>
+                                    <TextBlock Text="{Binding Date}" FontWeight="Bold"/>
+                                    <TextBlock Text="{Binding Diagnosis}"/>
+                                    <TextBlock Text="{Binding Recommendations}" TextWrapping="Wrap"/>
+                                </StackPanel>
+                            </Border>
+                        </DataTemplate>
+                    </ListView.ItemTemplate>
+                </ListView>
+                
+            </StackPanel>
+        </ScrollViewer>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" >
+            <Button Content="Сохранить прием" Click="SaveAppointment_Click" Style="{DynamicResource StandardButtonStyle}"/>
+            <Button Content="Изменить информацию о пациенте" Click="EditPatient_Click" Style="{DynamicResource StandardButtonStyle}"/>
+            <Button Content="Назад"  Click="Back_Click" Style="{DynamicResource StandardButtonStyle}"/>
+        </StackPanel>
+    </Grid>-->
+
+-------------------------------------------------------------PolzScreen---------------------------------------
+    <!--<Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="200"/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+
+        <Grid.RowDefinitions>
+            <RowDefinition/>
+            <RowDefinition Height="50"/>
+        </Grid.RowDefinitions>
+
+        <WrapPanel Orientation="Vertical">
+            <TextBlock Text="Идентефекатор врача:"/>
+            <TextBlock Text="{Binding CurrentDoctor.Id}" />
+            <TextBlock Text="Имя:"/>
+            <TextBlock Text="{Binding CurrentDoctor.Name}" />
+            <TextBlock Text="Фамилия"/>
+            <TextBlock Text="{Binding CurrentDoctor.LastName}" />
+            <TextBlock Text="Отчество:" />
+            <TextBlock Text="{Binding CurrentDoctor.MiddleName}" />
+            <TextBlock Text="Специализация:" />
+            <TextBlock Text="{Binding CurrentDoctor.Specialisation}" />
+        </WrapPanel>
+
+
+        <ListView Grid.Column="1" Grid.Row="0" 
+                  ItemsSource="{Binding Patients}" 
+                  SelectedItem="{Binding SelectedPacient}"
+                  >
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <Border  BorderThickness="1"  >
+                        <StackPanel>
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="ID: " FontWeight="Bold"/>
+                                <TextBlock Text="{Binding Id}"/>
+                            </StackPanel>
+                            
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="ФИО: " FontWeight="Bold"/>
+                                <TextBlock Text="{Binding LastName}"/>
+                                <TextBlock Text=" "/>
+                                <TextBlock Text="{Binding Name}"/>
+                                <TextBlock Text=" "/>
+                                <TextBlock Text="{Binding MiddleName}"/>
+                            </StackPanel>
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="Телефон: " FontWeight="Bold"/>
+                                <TextBlock Text="{Binding PhoneNumber}"/>
+                            </StackPanel>
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="Дата рождения: " FontWeight="Bold"/>
+                                <TextBlock Text="{Binding Birthday}"/>
+                            </StackPanel>
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="Приемов: " FontWeight="Bold"/>
+                                <TextBlock Text="{Binding PacientStories.Count}"/>
+                            </StackPanel>
+                        </StackPanel>
+                    </Border>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+
+
+        <StackPanel Grid.Column="1" Grid.Row="1" Orientation="Horizontal" >
+            <Button Content="Создать пациента " VerticalAlignment="Center" Click="CreatePatient_Click" Style="{DynamicResource StandardButtonStyle}"/>
+            <Button Content="Начать прием" VerticalAlignment="Center" Click="StartAppointment_Click"  Style="{DynamicResource StandardButtonStyle}"/>
+            <Button Content="Изменить информацию" VerticalAlignment="Center" Click="EditPatient_Click" Style="{DynamicResource StandardButtonStyle}"/>
+        </StackPanel>
+    </Grid>-->
+
+-------------------------------------------------------------EditPacient---------------------------------------------------
+
+    <!--<Grid>
+       
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Label Grid.Row="0" Content="Редактирование информации о пациенте"  Style="{DynamicResource TopLabel}" />
+
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+               
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition/>
+                    </Grid.ColumnDefinitions>
+
+                    <TextBlock Grid.Row="0" Grid.Column="0" Text="ID:"  VerticalAlignment="Center"/>
+                    <TextBlock Grid.Row="0" Grid.Column="1" Text="{Binding SelectedPacient.Id}" VerticalAlignment="Center" FontWeight="Bold"/>
+
+                    <TextBlock Grid.Row="1" Grid.Column="0" Text="Фамилия:"  VerticalAlignment="Center"/>
+                    <StackPanel Orientation="Vertical" Grid.Row="1" Grid.Column="1">
+                        <TextBox x:Name="_pacientLastName">
+                            <TextBox.Text>
+                                <Binding Path=" SelectedPacient.LastName" UpdateSourceTrigger="PropertyChanged">
+                                    <Binding.ValidationRules>
+                                        <valid:EmptySpace ValidatesOnTargetUpdated="True"/>
+                                        <valid:TextRule ValidatesOnTargetUpdated="True"/>
+                                    </Binding.ValidationRules>
+                                </Binding>
+                            </TextBox.Text>
+                        </TextBox>
+
+                        <ItemsControl ItemsSource="{Binding ElementName=_pacientLastName,Path=(Validation.Errors)}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+
+                    <TextBlock Grid.Row="2" Grid.Column="0" Text="Имя:"  VerticalAlignment="Center"/>
+                    <StackPanel Orientation="Vertical" Grid.Row="2" Grid.Column="1">
+                        <TextBox x:Name="_pacientName">
+                            <TextBox.Text>
+                                <Binding Path=" SelectedPacient.Name" UpdateSourceTrigger="PropertyChanged">
+                                    <Binding.ValidationRules>
+                                        <valid:EmptySpace ValidatesOnTargetUpdated="True"/>
+                                        <valid:TextRule ValidatesOnTargetUpdated="True"/>
+                                    </Binding.ValidationRules>
+                                </Binding>
+                            </TextBox.Text>
+                        </TextBox>
+
+                        <ItemsControl ItemsSource="{Binding ElementName=_pacientName,Path=(Validation.Errors)}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+
+                    <TextBlock Grid.Row="3" Grid.Column="0" Text="Отчество:" VerticalAlignment="Center"/>
+                    <StackPanel Orientation="Vertical" Grid.Row="3" Grid.Column="1">
+                        <TextBox x:Name="_pacientMiddleName">
+                            <TextBox.Text>
+                                <Binding Path=" SelectedPacient.MiddleName" UpdateSourceTrigger="PropertyChanged">
+                                    <Binding.ValidationRules>
+                                        <valid:EmptySpace ValidatesOnTargetUpdated="True"/>
+                                        <valid:TextRule ValidatesOnTargetUpdated="True"/>
+                                    </Binding.ValidationRules>
+                                </Binding>
+                            </TextBox.Text>
+                        </TextBox>
+
+                        <ItemsControl ItemsSource="{Binding ElementName=_pacientMiddleName,Path=(Validation.Errors)}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+
+                    <TextBlock Grid.Row="4" Grid.Column="0" Text="Дата рождения:" VerticalAlignment="Center"/>
+                    <StackPanel Orientation="Vertical" Grid.Row="4" Grid.Column="1">
+                        <DatePicker x:Name="_pacientBirthday">
+                            <DatePicker.SelectedDate>
+                                <Binding Path=" SelectedPacient.Birthday" UpdateSourceTrigger="PropertyChanged">
+                                    <Binding.ValidationRules>
+                                        <valid:EmptySpace ValidatesOnTargetUpdated="True"/>
+                                        <valid:DateRule ValidatesOnTargetUpdated="True"/>
+                                    </Binding.ValidationRules>
+                                </Binding>
+                            </DatePicker.SelectedDate>
+                        </DatePicker>
+
+                        <ItemsControl ItemsSource="{Binding ElementName=_pacientBirthday,Path=(Validation.Errors)}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+
+                    <TextBlock Grid.Row="5" Grid.Column="0" Text="Телефон:" VerticalAlignment="Center"/>
+                    <StackPanel Orientation="Vertical" Grid.Row="5" Grid.Column="1">
+                        <TextBox x:Name="_pacientPhone">
+                            <TextBox.Text>
+                                <Binding Path=" SelectedPacient.PhoneNumber" UpdateSourceTrigger="PropertyChanged">
+                                    <Binding.ValidationRules>
+                                        <valid:EmptySpace ValidatesOnTargetUpdated="True"/>
+                                        <valid:PhoneRule ValidatesOnTargetUpdated="True"/>
+                                    </Binding.ValidationRules>
+                                </Binding>
+                            </TextBox.Text>
+                        </TextBox>
+
+                        <ItemsControl ItemsSource="{Binding ElementName=_pacientPhone,Path=(Validation.Errors)}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+                </Grid>
+               
+                <StackPanel>
+                    <Button Content="Добавить прием" 
+                        Click="AddAppointment_Click" HorizontalAlignment="Left" Style="{DynamicResource StandardButtonStyle}"/>
+
+                    <ListView ItemsSource="{Binding SelectedPacient.PacientStories}" 
+                            Height="200" Margin="5">
+                        <ListView.ItemTemplate>
+                            <DataTemplate>
+                                <Border BorderBrush="LightGray" BorderThickness="0,0,0,1" Padding="5">
+                                    <Grid>
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="100"/>
+                                            <ColumnDefinition Width="*"/>
+                                            <ColumnDefinition/>
+                                            <ColumnDefinition Width="Auto"/>
+                                        </Grid.ColumnDefinitions>
+
+                                        <TextBlock Grid.Column="0" Text="{Binding Date}" VerticalAlignment="Center"/>
+                                        <TextBlock Grid.Column="1" Text="{Binding DoctorId}" VerticalAlignment="Center"/>
+                                        <TextBlock Grid.Column="1" Text="{Binding CurrentDoctor.LastName}" VerticalAlignment="Center"/>
+                                        <TextBlock Grid.Column="1" Text="{Binding DoctorId.MiddleName}" VerticalAlignment="Center"/>
+                                        <TextBlock Grid.Column="2" Text="{Binding Diagnosis}" VerticalAlignment="Center" 
+                                                TextWrapping="Wrap" Margin="5,0"/>
+                                        <Button Grid.Column="3" Content="✏️" Padding="5,2" Margin="5,0"
+                                            Click="EditAppointment_Click"
+                                            />
+                                    </Grid>
+                                </Border>
+                            </DataTemplate>
+                        </ListView.ItemTemplate>
+                    </ListView>
+                </StackPanel>
+                
+            </StackPanel>
+        </ScrollViewer>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center" Margin=" 0 0 10 0">
+            <Button Click="SavePatient_Click" Style="{DynamicResource AddButtonStyle}"/>
+            <Button Content="Отмена" Click="Cancel_Click" Style="{DynamicResource StandardButtonStyle}"/>
+            <Button Click="DeletePatient_Click" Style="{DynamicResource DeleteButtonStyle}"/>
+        </StackPanel>
+        
+    </Grid>-->

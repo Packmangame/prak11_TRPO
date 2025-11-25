@@ -1,0 +1,23 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Color x:Key="BackgroundColor">#FFE6F0FF</Color>
+    <Color x:Key="ForegroundColor">#FF000000</Color>
+    <Color x:Key="PrimaryColor">#FF00CED1</Color>
+    <Color x:Key="SecondaryColor">#FF00FF7F</Color>
+    <Color x:Key="BorderColor">#FF00BFFF</Color>
+    <Color x:Key="HoverColor">#FF00CED1</Color>
+    <Color x:Key="PressedColor">#FF20B2AA</Color>
+    <Color x:Key="DeleteColor">#FFFF4500</Color>
+    <Color x:Key="AddColor">#FF32CD32</Color>
+
+    <SolidColorBrush x:Key="BackgroundBrush" Color="{StaticResource BackgroundColor}"/>
+    <SolidColorBrush x:Key="ForegroundBrush" Color="{StaticResource ForegroundColor}"/>
+    <SolidColorBrush x:Key="PrimaryBrush" Color="{StaticResource PrimaryColor}"/>
+    <SolidColorBrush x:Key="SecondaryBrush" Color="{StaticResource SecondaryColor}"/>
+    <SolidColorBrush x:Key="BorderBrush" Color="{StaticResource BorderColor}"/>
+    <SolidColorBrush x:Key="HoverBrush" Color="{StaticResource HoverColor}"/>
+    <SolidColorBrush x:Key="PressedBrush" Color="{StaticResource PressedColor}"/>
+    <SolidColorBrush x:Key="DeleteBrush" Color="{StaticResource DeleteColor}"/>
+    <SolidColorBrush x:Key="AddBrush" Color="{StaticResource AddColor}"/>
+</ResourceDictionary>

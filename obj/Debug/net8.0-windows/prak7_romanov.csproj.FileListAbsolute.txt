@@ -1,0 +1,200 @@
+C:\Users\st310-08\Documents\Romanov\prak7_romanov\bin\Debug\net8.0-windows\prak7_romanov.exe
+C:\Users\st310-08\Documents\Romanov\prak7_romanov\bin\Debug\net8.0-windows\prak7_romanov.deps.json
+C:\Users\st310-08\Documents\Romanov\prak7_romanov\bin\Debug\net8.0-windows\prak7_romanov.runtimeconfig.json
+C:\Users\st310-08\Documents\Romanov\prak7_romanov\bin\Debug\net8.0-windows\prak7_romanov.dll
+C:\Users\st310-08\Documents\Romanov\prak7_romanov\bin\Debug\net8.0-windows\prak7_romanov.pdb
+C:\Users\st310-08\Documents\Romanov\prak7_romanov\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\st310-08\Documents\Romanov\prak7_romanov\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\st310-08\Documents\Romanov\prak7_romanov\obj\Debug\net8.0-windows\prak7_romanov_MarkupCompile.cache
+C:\Users\st310-08\Documents\Romanov\prak7_romanov\obj\Debug\net8.0-windows\prak7_romanov_MarkupCompile.lref
+C:\Users\st310-08\Documents\Romanov\prak7_romanov\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\st310-08\Documents\Romanov\prak7_romanov\obj\Debug\net8.0-windows\prak7_romanov.g.resources
+C:\Users\st310-08\Documents\Romanov\prak7_romanov\obj\Debug\net8.0-windows\prak7_romanov.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\st310-08\Documents\Romanov\prak7_romanov\obj\Debug\net8.0-windows\prak7_romanov.AssemblyInfoInputs.cache
+C:\Users\st310-08\Documents\Romanov\prak7_romanov\obj\Debug\net8.0-windows\prak7_romanov.AssemblyInfo.cs
+C:\Users\st310-08\Documents\Romanov\prak7_romanov\obj\Debug\net8.0-windows\prak7_romanov.csproj.CoreCompileInputs.cache
+C:\Users\st310-08\Documents\Romanov\prak7_romanov\obj\Debug\net8.0-windows\prak7_romanov.dll
+C:\Users\st310-08\Documents\Romanov\prak7_romanov\obj\Debug\net8.0-windows\refint\prak7_romanov.dll
+C:\Users\st310-08\Documents\Romanov\prak7_romanov\obj\Debug\net8.0-windows\prak7_romanov.pdb
+C:\Users\st310-08\Documents\Romanov\prak7_romanov\obj\Debug\net8.0-windows\prak7_romanov.genruntimeconfig.cache
+C:\Users\st310-08\Documents\Romanov\prak7_romanov\obj\Debug\net8.0-windows\ref\prak7_romanov.dll
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\obj\Debug\net8.0-windows\Styles\Colors.baml
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\obj\Debug\net8.0-windows\Styles\Themes\DarkTheme.baml
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\obj\Debug\net8.0-windows\Styles\Themes\LightTheme.baml
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\obj\Debug\net8.0-windows\Pages\CreatePacient.g.cs
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\obj\Debug\net8.0-windows\Pages\EditPacient.g.cs
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\obj\Debug\net8.0-windows\Pages\LoginScreen.g.cs
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\obj\Debug\net8.0-windows\Pages\MainPage.g.cs
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\obj\Debug\net8.0-windows\Pages\PolzScreen.g.cs
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\obj\Debug\net8.0-windows\Pages\PriemScreen.g.cs
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\obj\Debug\net8.0-windows\Pages\RegisterScreen.g.cs
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov_MarkupCompile.cache
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov_MarkupCompile.lref
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\bin\Debug\net8.0-windows\prak7_romanov.exe
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\bin\Debug\net8.0-windows\prak7_romanov.deps.json
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\bin\Debug\net8.0-windows\prak7_romanov.runtimeconfig.json
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\bin\Debug\net8.0-windows\prak7_romanov.dll
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\bin\Debug\net8.0-windows\prak7_romanov.pdb
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\obj\Debug\net8.0-windows\Styles\ButtonsStyles.baml
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\obj\Debug\net8.0-windows\App.baml
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\obj\Debug\net8.0-windows\Pages\CreatePacient.baml
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\obj\Debug\net8.0-windows\Pages\EditPacient.baml
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\obj\Debug\net8.0-windows\Pages\LoginScreen.baml
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\obj\Debug\net8.0-windows\Pages\MainPage.baml
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\obj\Debug\net8.0-windows\Pages\PolzScreen.baml
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\obj\Debug\net8.0-windows\Pages\PriemScreen.baml
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\obj\Debug\net8.0-windows\Pages\RegisterScreen.baml
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.g.resources
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.AssemblyInfoInputs.cache
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.AssemblyInfo.cs
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.csproj.CoreCompileInputs.cache
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.sourcelink.json
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.dll
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\obj\Debug\net8.0-windows\refint\prak7_romanov.dll
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.pdb
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.genruntimeconfig.cache
+C:\Users\st310-08\Documents\Romanov\prak8\prak7_TRPO\obj\Debug\net8.0-windows\ref\prak7_romanov.dll
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\bin\Debug\net8.0-windows\prak7_romanov.exe
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\bin\Debug\net8.0-windows\prak7_romanov.deps.json
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\bin\Debug\net8.0-windows\prak7_romanov.runtimeconfig.json
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\bin\Debug\net8.0-windows\prak7_romanov.dll
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\bin\Debug\net8.0-windows\prak7_romanov.pdb
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\obj\Debug\net8.0-windows\Styles\Colors.baml
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\obj\Debug\net8.0-windows\Styles\Themes\DarkTheme.baml
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\obj\Debug\net8.0-windows\Styles\Themes\LightTheme.baml
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\obj\Debug\net8.0-windows\Pages\CreatePacient.g.cs
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\obj\Debug\net8.0-windows\Pages\EditPacient.g.cs
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\obj\Debug\net8.0-windows\Pages\LoginScreen.g.cs
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\obj\Debug\net8.0-windows\Pages\MainPage.g.cs
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\obj\Debug\net8.0-windows\Pages\PolzScreen.g.cs
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\obj\Debug\net8.0-windows\Pages\PriemScreen.g.cs
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\obj\Debug\net8.0-windows\Pages\RegisterScreen.g.cs
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov_MarkupCompile.cache
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov_MarkupCompile.lref
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\obj\Debug\net8.0-windows\Pages\CreatePacient.baml
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\obj\Debug\net8.0-windows\Pages\EditPacient.baml
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\obj\Debug\net8.0-windows\Pages\LoginScreen.baml
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\obj\Debug\net8.0-windows\Pages\MainPage.baml
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\obj\Debug\net8.0-windows\Pages\PolzScreen.baml
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\obj\Debug\net8.0-windows\Pages\PriemScreen.baml
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\obj\Debug\net8.0-windows\Pages\RegisterScreen.baml
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.g.resources
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.AssemblyInfoInputs.cache
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.AssemblyInfo.cs
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.csproj.CoreCompileInputs.cache
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.sourcelink.json
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.dll
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\obj\Debug\net8.0-windows\refint\prak7_romanov.dll
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.pdb
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.genruntimeconfig.cache
+C:\Users\artur\Desktop\Новая папка (2)\prak7_TRPO\obj\Debug\net8.0-windows\ref\prak7_romanov.dll
+C:\Users\artur\Desktop\prak7_TRPO\bin\Debug\net8.0-windows\prak7_romanov.exe
+C:\Users\artur\Desktop\prak7_TRPO\bin\Debug\net8.0-windows\prak7_romanov.dll.config
+C:\Users\artur\Desktop\prak7_TRPO\bin\Debug\net8.0-windows\prak7_romanov.deps.json
+C:\Users\artur\Desktop\prak7_TRPO\bin\Debug\net8.0-windows\prak7_romanov.runtimeconfig.json
+C:\Users\artur\Desktop\prak7_TRPO\bin\Debug\net8.0-windows\prak7_romanov.dll
+C:\Users\artur\Desktop\prak7_TRPO\bin\Debug\net8.0-windows\prak7_romanov.pdb
+C:\Users\artur\Desktop\prak7_TRPO\bin\Debug\net8.0-windows\MaterialDesignColors.dll
+C:\Users\artur\Desktop\prak7_TRPO\bin\Debug\net8.0-windows\MaterialDesignThemes.Wpf.dll
+C:\Users\artur\Desktop\prak7_TRPO\bin\Debug\net8.0-windows\Microsoft.Xaml.Behaviors.dll
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.csproj.AssemblyReference.cache
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\Styles\Themes\DarkTheme.baml
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\Styles\Themes\LightTheme.baml
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\Styles\Themes\MaterialDesign\DarkTheme.baml
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\Styles\Themes\MaterialDesign\LightTheme.baml
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\Styles\UI\all.baml
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\Styles\UI\MaterialDesign\MatDesign.baml
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\Pages\CreatePacient.g.cs
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\Pages\EditPacient.g.cs
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\Pages\LoginScreen.g.cs
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\Pages\MainPage.g.cs
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\Pages\PolzScreen.g.cs
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\Pages\PriemScreen.g.cs
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\Pages\RegisterScreen.g.cs
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov_Content.g.cs
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov_MarkupCompile.cache
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov_MarkupCompile.lref
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\App.baml
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\Pages\CreatePacient.baml
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\Pages\EditPacient.baml
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\Pages\LoginScreen.baml
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\Pages\MainPage.baml
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\Pages\PolzScreen.baml
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\Pages\PriemScreen.baml
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\Pages\RegisterScreen.baml
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.g.resources
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.AssemblyInfoInputs.cache
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.AssemblyInfo.cs
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.csproj.CoreCompileInputs.cache
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.sourcelink.json
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\prak7_ro.E5E464AB.Up2Date
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.dll
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\refint\prak7_romanov.dll
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.pdb
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.genruntimeconfig.cache
+C:\Users\artur\Desktop\prak7_TRPO\obj\Debug\net8.0-windows\ref\prak7_romanov.dll
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\bin\Debug\net8.0-windows\prak7_romanov.exe
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\bin\Debug\net8.0-windows\prak7_romanov.dll.config
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\bin\Debug\net8.0-windows\prak7_romanov.deps.json
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\bin\Debug\net8.0-windows\prak7_romanov.runtimeconfig.json
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\bin\Debug\net8.0-windows\prak7_romanov.dll
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\bin\Debug\net8.0-windows\prak7_romanov.pdb
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\bin\Debug\net8.0-windows\MaterialDesignColors.dll
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\bin\Debug\net8.0-windows\MaterialDesignThemes.Wpf.dll
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\bin\Debug\net8.0-windows\Microsoft.Xaml.Behaviors.dll
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.csproj.AssemblyReference.cache
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\Styles\Themes\DarkTheme.baml
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\Styles\Themes\LightTheme.baml
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\Styles\Themes\MaterialDesign\DarkTheme.baml
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\Styles\Themes\MaterialDesign\LightTheme.baml
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\Styles\UI\all.baml
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\Styles\UI\MaterialDesign\MatDesign.baml
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\Pages\CreatePacient.g.cs
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\Pages\EditPacient.g.cs
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\Pages\LoginScreen.g.cs
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\Pages\MainPage.g.cs
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\Pages\PolzScreen.g.cs
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\Pages\PriemScreen.g.cs
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\Pages\RegisterScreen.g.cs
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov_Content.g.cs
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov_MarkupCompile.cache
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov_MarkupCompile.lref
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\App.baml
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\Pages\CreatePacient.baml
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\Pages\EditPacient.baml
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\Pages\LoginScreen.baml
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\Pages\MainPage.baml
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\Pages\PolzScreen.baml
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\Pages\PriemScreen.baml
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\Pages\RegisterScreen.baml
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.g.resources
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.AssemblyInfoInputs.cache
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.AssemblyInfo.cs
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.csproj.CoreCompileInputs.cache
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.sourcelink.json
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\prak7_ro.E5E464AB.Up2Date
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.dll
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\refint\prak7_romanov.dll
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.pdb
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\prak7_romanov.genruntimeconfig.cache
+C:\Users\st310-08\Documents\Romanov\prak7_TRPO\obj\Debug\net8.0-windows\ref\prak7_romanov.dll

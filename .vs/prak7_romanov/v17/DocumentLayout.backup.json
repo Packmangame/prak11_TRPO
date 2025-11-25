@@ -1,0 +1,337 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\st310-08\\Documents\\Romanov\\prak7_TRPO\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1A03BA52-20FD-4F55-8385-8EF78D8D209E}|prak7_romanov.csproj|c:\\users\\st310-08\\documents\\romanov\\prak7_trpo\\pages\\polzscreen.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1A03BA52-20FD-4F55-8385-8EF78D8D209E}|prak7_romanov.csproj|solutionrelative:pages\\polzscreen.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A03BA52-20FD-4F55-8385-8EF78D8D209E}|prak7_romanov.csproj|c:\\users\\st310-08\\documents\\romanov\\prak7_trpo\\pages\\polzscreen.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A03BA52-20FD-4F55-8385-8EF78D8D209E}|prak7_romanov.csproj|solutionrelative:pages\\polzscreen.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\st310-08\\AppData\\Local\\Temp\\.vsdbgsrc\\5917cbb70f9b28a245decce13428c9b8b0242b7bced3975c23780bdc4e8c9caa\\XamlReader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A03BA52-20FD-4F55-8385-8EF78D8D209E}|prak7_romanov.csproj|c:\\users\\st310-08\\documents\\romanov\\prak7_trpo\\pages\\editpacient.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1A03BA52-20FD-4F55-8385-8EF78D8D209E}|prak7_romanov.csproj|solutionrelative:pages\\editpacient.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A03BA52-20FD-4F55-8385-8EF78D8D209E}|prak7_romanov.csproj|c:\\users\\st310-08\\documents\\romanov\\prak7_trpo\\pages\\createpacient.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1A03BA52-20FD-4F55-8385-8EF78D8D209E}|prak7_romanov.csproj|solutionrelative:pages\\createpacient.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A03BA52-20FD-4F55-8385-8EF78D8D209E}|prak7_romanov.csproj|c:\\users\\st310-08\\documents\\romanov\\prak7_trpo\\1.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{1A03BA52-20FD-4F55-8385-8EF78D8D209E}|prak7_romanov.csproj|solutionrelative:1.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A03BA52-20FD-4F55-8385-8EF78D8D209E}|prak7_romanov.csproj|c:\\users\\st310-08\\documents\\romanov\\prak7_trpo\\pages\\createpacient.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A03BA52-20FD-4F55-8385-8EF78D8D209E}|prak7_romanov.csproj|solutionrelative:pages\\createpacient.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A03BA52-20FD-4F55-8385-8EF78D8D209E}|prak7_romanov.csproj|c:\\users\\st310-08\\documents\\romanov\\prak7_trpo\\pages\\editpacient.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A03BA52-20FD-4F55-8385-8EF78D8D209E}|prak7_romanov.csproj|solutionrelative:pages\\editpacient.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A03BA52-20FD-4F55-8385-8EF78D8D209E}|prak7_romanov.csproj|c:\\users\\st310-08\\documents\\romanov\\prak7_trpo\\styles\\ui\\materialdesign\\matdesign.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1A03BA52-20FD-4F55-8385-8EF78D8D209E}|prak7_romanov.csproj|solutionrelative:styles\\ui\\materialdesign\\matdesign.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A03BA52-20FD-4F55-8385-8EF78D8D209E}|prak7_romanov.csproj|c:\\users\\st310-08\\documents\\romanov\\prak7_trpo\\classes\\pacient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A03BA52-20FD-4F55-8385-8EF78D8D209E}|prak7_romanov.csproj|solutionrelative:classes\\pacient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A03BA52-20FD-4F55-8385-8EF78D8D209E}|prak7_romanov.csproj|c:\\users\\st310-08\\documents\\romanov\\prak7_trpo\\classes\\pacientstory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A03BA52-20FD-4F55-8385-8EF78D8D209E}|prak7_romanov.csproj|solutionrelative:classes\\pacientstory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A03BA52-20FD-4F55-8385-8EF78D8D209E}|prak7_romanov.csproj|c:\\users\\st310-08\\documents\\romanov\\prak7_trpo\\pages\\registerscreen.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A03BA52-20FD-4F55-8385-8EF78D8D209E}|prak7_romanov.csproj|solutionrelative:pages\\registerscreen.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A03BA52-20FD-4F55-8385-8EF78D8D209E}|prak7_romanov.csproj|c:\\users\\st310-08\\documents\\romanov\\prak7_trpo\\pages\\priemscreen.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A03BA52-20FD-4F55-8385-8EF78D8D209E}|prak7_romanov.csproj|solutionrelative:pages\\priemscreen.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A03BA52-20FD-4F55-8385-8EF78D8D209E}|prak7_romanov.csproj|c:\\users\\st310-08\\documents\\romanov\\prak7_trpo\\pages\\loginscreen.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A03BA52-20FD-4F55-8385-8EF78D8D209E}|prak7_romanov.csproj|solutionrelative:pages\\loginscreen.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A03BA52-20FD-4F55-8385-8EF78D8D209E}|prak7_romanov.csproj|c:\\users\\st310-08\\documents\\romanov\\prak7_trpo\\styles\\themes\\darktheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1A03BA52-20FD-4F55-8385-8EF78D8D209E}|prak7_romanov.csproj|solutionrelative:styles\\themes\\darktheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A03BA52-20FD-4F55-8385-8EF78D8D209E}|prak7_romanov.csproj|c:\\users\\st310-08\\documents\\romanov\\prak7_trpo\\pages\\registerscreen.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1A03BA52-20FD-4F55-8385-8EF78D8D209E}|prak7_romanov.csproj|solutionrelative:pages\\registerscreen.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A03BA52-20FD-4F55-8385-8EF78D8D209E}|prak7_romanov.csproj|c:\\users\\st310-08\\documents\\romanov\\prak7_trpo\\styles\\themes\\lighttheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1A03BA52-20FD-4F55-8385-8EF78D8D209E}|prak7_romanov.csproj|solutionrelative:styles\\themes\\lighttheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A03BA52-20FD-4F55-8385-8EF78D8D209E}|prak7_romanov.csproj|c:\\users\\st310-08\\documents\\romanov\\prak7_trpo\\pages\\loginscreen.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1A03BA52-20FD-4F55-8385-8EF78D8D209E}|prak7_romanov.csproj|solutionrelative:pages\\loginscreen.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A03BA52-20FD-4F55-8385-8EF78D8D209E}|prak7_romanov.csproj|c:\\users\\st310-08\\documents\\romanov\\prak7_trpo\\pages\\priemscreen.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1A03BA52-20FD-4F55-8385-8EF78D8D209E}|prak7_romanov.csproj|solutionrelative:pages\\priemscreen.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LightTheme.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Documents\\Romanov\\prak7_TRPO\\Styles\\Themes\\LightTheme.xaml",
+              "RelativeDocumentMoniker": "Styles\\Themes\\LightTheme.xaml",
+              "ToolTip": "C:\\Users\\st310-08\\Documents\\Romanov\\prak7_TRPO\\Styles\\Themes\\LightTheme.xaml",
+              "RelativeToolTip": "Styles\\Themes\\LightTheme.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T03:35:04.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DarkTheme.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Documents\\Romanov\\prak7_TRPO\\Styles\\Themes\\DarkTheme.xaml",
+              "RelativeDocumentMoniker": "Styles\\Themes\\DarkTheme.xaml",
+              "ToolTip": "C:\\Users\\st310-08\\Documents\\Romanov\\prak7_TRPO\\Styles\\Themes\\DarkTheme.xaml",
+              "RelativeToolTip": "Styles\\Themes\\DarkTheme.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T03:34:38.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EditPacient.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Documents\\Romanov\\prak7_TRPO\\Pages\\EditPacient.xaml",
+              "RelativeDocumentMoniker": "Pages\\EditPacient.xaml",
+              "ToolTip": "C:\\Users\\st310-08\\Documents\\Romanov\\prak7_TRPO\\Pages\\EditPacient.xaml",
+              "RelativeToolTip": "Pages\\EditPacient.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-24T16:04:58.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginScreen.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Documents\\Romanov\\prak7_TRPO\\Pages\\LoginScreen.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\LoginScreen.xaml.cs",
+              "ToolTip": "C:\\Users\\st310-08\\Documents\\Romanov\\prak7_TRPO\\Pages\\LoginScreen.xaml.cs",
+              "RelativeToolTip": "Pages\\LoginScreen.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAABwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T04:00:32.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PolzScreen.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Documents\\Romanov\\prak7_TRPO\\Pages\\PolzScreen.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\PolzScreen.xaml.cs",
+              "ToolTip": "C:\\Users\\st310-08\\Documents\\Romanov\\prak7_TRPO\\Pages\\PolzScreen.xaml.cs",
+              "RelativeToolTip": "Pages\\PolzScreen.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAABwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T04:00:58.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MatDesign.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Documents\\Romanov\\prak7_TRPO\\Styles\\UI\\MaterialDesign\\MatDesign.xaml",
+              "RelativeDocumentMoniker": "Styles\\UI\\MaterialDesign\\MatDesign.xaml",
+              "ToolTip": "C:\\Users\\st310-08\\Documents\\Romanov\\prak7_TRPO\\Styles\\UI\\MaterialDesign\\MatDesign.xaml",
+              "RelativeToolTip": "Styles\\UI\\MaterialDesign\\MatDesign.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-24T16:07:23.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RegisterScreen.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Documents\\Romanov\\prak7_TRPO\\Pages\\RegisterScreen.xaml",
+              "RelativeDocumentMoniker": "Pages\\RegisterScreen.xaml",
+              "ToolTip": "C:\\Users\\st310-08\\Documents\\Romanov\\prak7_TRPO\\Pages\\RegisterScreen.xaml",
+              "RelativeToolTip": "Pages\\RegisterScreen.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-24T16:06:38.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PolzScreen.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Documents\\Romanov\\prak7_TRPO\\Pages\\PolzScreen.xaml",
+              "RelativeDocumentMoniker": "Pages\\PolzScreen.xaml",
+              "ToolTip": "C:\\Users\\st310-08\\Documents\\Romanov\\prak7_TRPO\\Pages\\PolzScreen.xaml",
+              "RelativeToolTip": "Pages\\PolzScreen.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-24T16:05:21.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "XamlReader.cs",
+              "DocumentMoniker": "C:\\Users\\st310-08\\AppData\\Local\\Temp\\.vsdbgsrc\\5917cbb70f9b28a245decce13428c9b8b0242b7bced3975c23780bdc4e8c9caa\\XamlReader.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\5917cbb70f9b28a245decce13428c9b8b0242b7bced3975c23780bdc4e8c9caa\\XamlReader.cs",
+              "ToolTip": "C:\\Users\\st310-08\\AppData\\Local\\Temp\\.vsdbgsrc\\5917cbb70f9b28a245decce13428c9b8b0242b7bced3975c23780bdc4e8c9caa\\XamlReader.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\5917cbb70f9b28a245decce13428c9b8b0242b7bced3975c23780bdc4e8c9caa\\XamlReader.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "ViewState": "AgIAAOgBAAAAAAAAAAAgwP4BAAACAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T04:12:38.601Z",
+              "EditorCaption": " [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RegisterScreen.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Documents\\Romanov\\prak7_TRPO\\Pages\\RegisterScreen.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\RegisterScreen.xaml.cs",
+              "ToolTip": "C:\\Users\\st310-08\\Documents\\Romanov\\prak7_TRPO\\Pages\\RegisterScreen.xaml.cs",
+              "RelativeToolTip": "Pages\\RegisterScreen.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAABwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T04:01:15.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PriemScreen.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Documents\\Romanov\\prak7_TRPO\\Pages\\PriemScreen.xaml",
+              "RelativeDocumentMoniker": "Pages\\PriemScreen.xaml",
+              "ToolTip": "C:\\Users\\st310-08\\Documents\\Romanov\\prak7_TRPO\\Pages\\PriemScreen.xaml",
+              "RelativeToolTip": "Pages\\PriemScreen.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-24T16:06:11.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Pacient.cs",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Documents\\Romanov\\prak7_TRPO\\Classes\\Pacient.cs",
+              "RelativeDocumentMoniker": "Classes\\Pacient.cs",
+              "ToolTip": "C:\\Users\\st310-08\\Documents\\Romanov\\prak7_TRPO\\Classes\\Pacient.cs",
+              "RelativeToolTip": "Classes\\Pacient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T04:02:06.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PacientStory.cs",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Documents\\Romanov\\prak7_TRPO\\Classes\\PacientStory.cs",
+              "RelativeDocumentMoniker": "Classes\\PacientStory.cs",
+              "ToolTip": "C:\\Users\\st310-08\\Documents\\Romanov\\prak7_TRPO\\Classes\\PacientStory.cs",
+              "RelativeToolTip": "Classes\\PacientStory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T04:02:20.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CreatePacient.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Documents\\Romanov\\prak7_TRPO\\Pages\\CreatePacient.xaml",
+              "RelativeDocumentMoniker": "Pages\\CreatePacient.xaml",
+              "ToolTip": "C:\\Users\\st310-08\\Documents\\Romanov\\prak7_TRPO\\Pages\\CreatePacient.xaml",
+              "RelativeToolTip": "Pages\\CreatePacient.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-24T16:04:44.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CreatePacient.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Documents\\Romanov\\prak7_TRPO\\Pages\\CreatePacient.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\CreatePacient.xaml.cs",
+              "ToolTip": "C:\\Users\\st310-08\\Documents\\Romanov\\prak7_TRPO\\Pages\\CreatePacient.xaml.cs",
+              "RelativeToolTip": "Pages\\CreatePacient.xaml.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAowBoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T03:57:39.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EditPacient.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Documents\\Romanov\\prak7_TRPO\\Pages\\EditPacient.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\EditPacient.xaml.cs",
+              "ToolTip": "C:\\Users\\st310-08\\Documents\\Romanov\\prak7_TRPO\\Pages\\EditPacient.xaml.cs",
+              "RelativeToolTip": "Pages\\EditPacient.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAB2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T04:00:18.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "1.txt",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Documents\\Romanov\\prak7_TRPO\\1.txt",
+              "RelativeDocumentMoniker": "1.txt",
+              "ToolTip": "C:\\Users\\st310-08\\Documents\\Romanov\\prak7_TRPO\\1.txt",
+              "RelativeToolTip": "1.txt",
+              "ViewState": "AgIAAIwCAAAAAAAAAAAYwKQCAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-11-25T04:11:19.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PriemScreen.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Documents\\Romanov\\prak7_TRPO\\Pages\\PriemScreen.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\PriemScreen.xaml.cs",
+              "ToolTip": "C:\\Users\\st310-08\\Documents\\Romanov\\prak7_TRPO\\Pages\\PriemScreen.xaml.cs",
+              "RelativeToolTip": "Pages\\PriemScreen.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T04:01:06.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoginScreen.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Documents\\Romanov\\prak7_TRPO\\Pages\\LoginScreen.xaml",
+              "RelativeDocumentMoniker": "Pages\\LoginScreen.xaml",
+              "ToolTip": "C:\\Users\\st310-08\\Documents\\Romanov\\prak7_TRPO\\Pages\\LoginScreen.xaml",
+              "RelativeToolTip": "Pages\\LoginScreen.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-24T16:05:04.678Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

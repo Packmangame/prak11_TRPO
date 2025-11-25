@@ -1,0 +1,35 @@
+﻿<Window x:Class="prak7_romanov.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:prak7_romanov"
+        mc:Ignorable="d"
+        Title="Окно приема пациентов" Height="700" Width="900"
+        Background="{DynamicResource BackgroundBrush}">
+
+    
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+        <Frame Grid.Row="1" x:Name="MainFrame" NavigationUIVisibility="Hidden" 
+               Background="{DynamicResource BackgroundBrush}"/>
+        <Menu VerticalAlignment="Top" Grid.Row="0" 
+              Background="{DynamicResource BackgroundBrush}">
+            <MenuItem Header="Menu"
+                      Foreground="{DynamicResource ForegroundBrush}" 
+                      Background="{DynamicResource BackgroundBrush}">
+                <MenuItem Header="Settings" 
+                          Foreground="{DynamicResource ForegroundBrush}"
+                          Background="{DynamicResource BackgroundBrush}">
+                    <MenuItem Header="Swap Theme" Click="ChangeThemeButton_Click"
+                              Foreground="{DynamicResource ForegroundBrush}"
+                              Background="{DynamicResource BackgroundBrush}"/>
+                </MenuItem>
+
+            </MenuItem>
+        </Menu>
+    </Grid>
+</Window>

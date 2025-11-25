@@ -1,0 +1,36 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Color x:Key="BackgroundColor">#1E2A32</Color>
+    <Color x:Key="UpForegroundColor">#D6F4FF</Color>
+    <Color x:Key="ForegroundColor">#E4E8EB</Color>
+    <Color x:Key="PrimaryColor">#33B8B1</Color>
+    <Color x:Key="SecondaryColor">#33B8B1</Color>
+    <Color x:Key="BorderColor">#A1B4BF</Color>
+    <Color x:Key="HoverColor">#33B8B1</Color>
+
+    <Color x:Key="PressedColor">#4FC3C7</Color>
+    <Color x:Key="DeleteColor">#E65A4F</Color>
+    <Color x:Key="AddColor">#FF32CD32</Color>
+
+    <Color x:Key="Cards">#2A3C46</Color>
+
+    <Color x:Key="ErrorBackgroundColor">#3B1E1E</Color>
+    <Color x:Key="ErrorBorderColor">#FFB3B3</Color>
+
+    <Color x:Key="InputBackgroundColor">#324650</Color>
+
+    <SolidColorBrush x:Key="BackgroundBrush" Color="{StaticResource BackgroundColor}"/>
+    <SolidColorBrush x:Key="UpForegroundBrush" Color="{StaticResource UpForegroundColor}"/>
+    <SolidColorBrush x:Key="ForegroundBrush" Color="{StaticResource ForegroundColor}"/>
+    <SolidColorBrush x:Key="PrimaryBrush" Color="{StaticResource PrimaryColor}"/>
+    <SolidColorBrush x:Key="SecondaryBrush" Color="{StaticResource SecondaryColor}"/>
+    <SolidColorBrush x:Key="BorderBrush" Color="{StaticResource BorderColor}"/>
+    <SolidColorBrush x:Key="HoverBrush" Color="{StaticResource HoverColor}"/>
+    <SolidColorBrush x:Key="PressedBrush" Color="{StaticResource PressedColor}"/>
+    <SolidColorBrush x:Key="DeleteBrush" Color="{StaticResource DeleteColor}"/>
+    <SolidColorBrush x:Key="AddBrush" Color="{StaticResource AddColor}"/>
+    <SolidColorBrush x:Key="CardsColor" Color="{StaticResource Cards}"/>
+    <SolidColorBrush x:Key="ErrorBackgroundBrush" Color="{StaticResource ErrorBackgroundColor}"/>
+    <SolidColorBrush x:Key="ErrorBorderBrush" Color="{StaticResource ErrorBorderColor}"/>
+    <SolidColorBrush x:Key="InputBackgroundBrush" Color="{StaticResource InputBackgroundColor}"/>
+</ResourceDictionary>
